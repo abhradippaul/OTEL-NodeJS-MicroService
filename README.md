@@ -1,0 +1,4 @@
+STEPS
+
+- Open Telemetry
+- Signoz

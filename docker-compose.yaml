@@ -1,0 +1,24 @@
+version: "3.8"
+services:
+  rabbitmq:
+    image: rabbitmq:4-management
+    container_name: rabbitmq
+    restart: always
+    environment:
+      RABBITMQ_HOST: '%'
+      RABBITMQ_DEFAULT_USER: abhra
+      RABBITMQ_DEFAULT_PASS: 1234
+    ports:
+      - 5672:5672
+      - 15672:15672
+      - 1883:1883
+      
+  mongodb:
+    image: mongo
+    container_name: mongodb
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: abhra
+      MONGO_INITDB_ROOT_PASSWORD: 1234
+    ports:
+      - 27017:27017
